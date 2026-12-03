@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgLight" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#ECFDF5" />
+    </linearGradient>
+    <linearGradient id="kStem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+    <linearGradient id="kLower" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="38%" stop-color="#22C55E" />
+      <stop offset="100%" stop-color="#4ADE80" />
+    </linearGradient>
+    <linearGradient id="kUpper" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="50%" stop-color="#065F46" />
+      <stop offset="50.1%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgLight)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#064E3B" stroke-opacity="0.1" stroke-width="1.5" />
+  <!-- Left vertical capsule -->
+  <rect x="14.5" y="10.5" width="12.6" height="43" rx="6.3" fill="url(#kStem)" />
+  <rect x="17.3" y="14.5" width="2.1" height="16" rx="1.05" fill="#34D399" fill-opacity="0.3" />
+  <!-- Lower diagonal capsule -->
+  <g transform="rotate(44 37.5 40.5)">
+    <rect x="23" y="34.2" width="28.5" height="12.6" rx="6.3" fill="url(#kLower)" />
+    <rect x="27" y="36.9" width="14" height="2" rx="1" fill="#FFFFFF" fill-opacity="0.35" />
+  </g>
+  <!-- Upper overlapping two-tone capsule -->
+  <g transform="rotate(-44 36.5 24.5)">
+    <rect x="21.5" y="18.2" width="31" height="12.6" rx="6.3" fill="#064E3B" fill-opacity="0.16" transform="translate(0 1.4)" />
+    <rect x="21.5" y="18.2" width="31" height="12.6" rx="6.3" fill="url(#kUpper)" />
+    <rect x="26.5" y="20.7" width="18" height="2" rx="1" fill="#FFFFFF" fill-opacity="0.28" />
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+node_modules
+dist
+dev-dist
+coverage
+.aistudio
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+data/kumarsmed.db
+data/kumarsmed.db-shm
+data/kumarsmed.db-wal

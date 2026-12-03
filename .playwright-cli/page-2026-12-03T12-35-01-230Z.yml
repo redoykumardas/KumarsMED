@@ -1,0 +1,7 @@
+- generic [ref=e2]:
+  - status "Loading Kumars MED" [ref=e3]:
+    - generic [ref=e19]: Kumars MED
+    - paragraph [ref=e23]: Loading medical guides...
+  - dialog "Loading Kumars MED" [ref=e24]:
+    - generic [ref=e40]: Kumars MED
+    - paragraph [ref=e44]: Loading medical guides...

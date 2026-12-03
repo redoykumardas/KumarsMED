@@ -1,0 +1,226 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "Kumars MED" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - navigation "Primary navigation" [ref=e21]:
+          - link "Topics" [ref=e22] [cursor=pointer]:
+            - /url: /topics
+          - link "Explore Articles" [ref=e23] [cursor=pointer]:
+            - /url: /explore
+          - link "About" [ref=e24] [cursor=pointer]:
+            - /url: /about
+          - link "Tutorial" [ref=e25] [cursor=pointer]:
+            - /url: /tutorial
+          - link "Studio" [ref=e26] [cursor=pointer]:
+            - /url: /studio
+        - generic [ref=e27]:
+          - button "Real-time notifications (0 unread)" [ref=e29]:
+            - generic "Realtime connecting" [ref=e33]
+          - button "Saved reading list (1)" [ref=e34]:
+            - generic [ref=e37]: Saved (1)
+          - button "Open medical guide search" [ref=e38]:
+            - generic [ref=e42]: Search...
+            - generic [ref=e43]: ⌘K
+          - button "Sign In" [ref=e44]
+    - main [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - paragraph [ref=e55]: Doctor-Reviewed Public Health Library · 11 Visual Guides across 8 Specialties
+              - heading "Medical clarity, visually explained." [level=1] [ref=e56]
+              - paragraph [ref=e57]: Plain-language guides reviewed by licensed physicians and paired with interactive anatomical diagrams you can explore step by step.
+            - generic [ref=e58]:
+              - search "Search medical library" [ref=e59]:
+                - generic [ref=e60]:
+                  - generic [ref=e64]: Search medical topics or articles
+                  - searchbox "Search medical topics or articles" [ref=e65]
+                  - button "Search" [ref=e66]
+              - generic [ref=e67]:
+                - generic [ref=e68]: "Quick topics:"
+                - button "Heart Health" [ref=e69]
+                - button "Skin" [ref=e70]
+                - button "Child Care" [ref=e71]
+                - button "Diabetes" [ref=e72]
+                - button "Breathing" [ref=e73]
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - generic [ref=e77]: Interactive Visual Library
+                - generic [ref=e78]: Cardiology · Hypertension
+              - button "Explore Guide" [ref=e79]
+            - generic [ref=e83]:
+              - img "Fig 1. Cross-section of the human heart showing arterial outflow pressure zones." [ref=e84]
+              - 'button "Inspect anatomical pin 1: Aortic Arch & Systemic Pressure" [pressed] [ref=e85]':
+                - generic [ref=e87]: "1"
+              - 'button "Inspect anatomical pin 2: Left Ventricle Muscle Wall" [ref=e88]':
+                - generic [ref=e90]: "2"
+              - 'button "Inspect anatomical pin 3: Right Atrium & Venous Return" [ref=e91]':
+                - generic [ref=e93]: "3"
+              - 'button "Inspect anatomical pin 4: Descending Aorta & Organ Supply" [ref=e94]':
+                - generic [ref=e96]: "4"
+            - generic [ref=e97]:
+              - generic [ref=e98]:
+                - generic [ref=e99]: 1. Aortic Arch & Systemic Pressure
+                - generic [ref=e100]: Dr. Ananya Patel
+              - paragraph [ref=e101]: When blood pushes too forcefully against the elastic wall of the aorta, the vessel gradually stiffens, raising systolic pressure with every heartbeat.
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - heading "Top Medical Specialties" [level=2] [ref=e104]
+            - link "View All Topics" [ref=e105] [cursor=pointer]:
+              - /url: /topics
+          - generic [ref=e109]:
+            - button "Cardiology Verified Doctor 2 guides 100%" [ref=e110]:
+              - generic [ref=e117]:
+                - generic [ref=e118]: Cardiology
+                - generic [ref=e119]: Verified Doctor
+              - generic [ref=e125]:
+                - generic [ref=e126]: 2 guides
+                - generic [ref=e127]: 100%
+            - button "Dermatology Verified Doctor 1 guide 50%" [ref=e130]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: Dermatology
+                - generic [ref=e141]: Verified Doctor
+              - generic [ref=e147]:
+                - generic [ref=e148]: 1 guide
+                - generic [ref=e149]: 50%
+            - button "Pediatrics Verified Doctor 2 guides 100%" [ref=e152]:
+              - generic [ref=e160]:
+                - generic [ref=e161]: Pediatrics
+                - generic [ref=e162]: Verified Doctor
+              - generic [ref=e168]:
+                - generic [ref=e169]: 2 guides
+                - generic [ref=e170]: 100%
+            - button "Endocrinology Verified Doctor 2 guides 100%" [ref=e173]:
+              - generic [ref=e180]:
+                - generic [ref=e181]: Endocrinology
+                - generic [ref=e182]: Verified Doctor
+              - generic [ref=e188]:
+                - generic [ref=e189]: 2 guides
+                - generic [ref=e190]: 100%
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - heading "Featured Visual Guides" [level=2] [ref=e195]
+            - link "Explore Library" [ref=e196] [cursor=pointer]:
+              - /url: /explore
+          - generic [ref=e200]:
+            - link "Fig 1. Cross-section of the human heart showing arterial outflow pressure zones. Interactive Pins Hypertension How High Blood Pressure Strains Your Arteries and Heart Reviewed by Dr. Ananya Patel 418" [ref=e201] [cursor=pointer]:
+              - /url: /article/understanding-hypertension
+              - generic [ref=e202]:
+                - img "Fig 1. Cross-section of the human heart showing arterial outflow pressure zones." [ref=e203]
+                - generic [ref=e204]: Interactive Pins
+              - generic [ref=e205]:
+                - generic [ref=e206]:
+                  - generic [ref=e207]: Hypertension
+                  - heading "How High Blood Pressure Strains Your Arteries and Heart" [level=3] [ref=e208]
+                - generic [ref=e209]:
+                  - generic [ref=e210]: Reviewed by Dr. Ananya Patel
+                  - generic [ref=e211]: "418"
+            - 'link "Fig 1. Anatomical cross-section of skin layers showing the outer barrier and dermal vessels. Interactive Pins Eczema & Atopic Dermatitis Skin Barrier Repair in Eczema: Layers, Triggers, and Soothing Care Reviewed by Dr. Elena Rostova 342" [ref=e215] [cursor=pointer]':
+              - /url: /article/skin-barrier-eczema-guide
+              - generic [ref=e216]:
+                - img "Fig 1. Anatomical cross-section of skin layers showing the outer barrier and dermal vessels." [ref=e217]
+                - generic [ref=e218]: Interactive Pins
+              - generic [ref=e219]:
+                - generic [ref=e220]:
+                  - generic [ref=e221]: Eczema & Atopic Dermatitis
+                  - 'heading "Skin Barrier Repair in Eczema: Layers, Triggers, and Soothing Care" [level=3] [ref=e222]'
+                - generic [ref=e223]:
+                  - generic [ref=e224]: Reviewed by Dr. Elena Rostova
+                  - generic [ref=e225]: "342"
+            - 'link "Fig 1. Human lungs, bronchial branches, and alveolar gas-exchange clusters. Interactive Pins Asthma Inside an Asthma Flare: Airway Swelling, Mucus, and Bronchodilators Reviewed by Dr. Claire Dubois 289" [ref=e229] [cursor=pointer]':
+              - /url: /article/asthma-airways-visual-guide
+              - generic [ref=e230]:
+                - img "Fig 1. Human lungs, bronchial branches, and alveolar gas-exchange clusters." [ref=e231]
+                - generic [ref=e232]: Interactive Pins
+              - generic [ref=e233]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]: Asthma
+                  - 'heading "Inside an Asthma Flare: Airway Swelling, Mucus, and Bronchodilators" [level=3] [ref=e236]'
+                - generic [ref=e237]:
+                  - generic [ref=e238]: Reviewed by Dr. Claire Dubois
+                  - generic [ref=e239]: "289"
+            - 'link "Fig 1. Pancreatic insulin secretion and cellular GLUT4 glucose gate activation. Interactive Pins Type 2 Diabetes How Insulin Unlocks Cells: Understanding Blood Sugar and Type 2 Diabetes Reviewed by Dr. Kenji Tanaka 376" [ref=e243] [cursor=pointer]':
+              - /url: /article/insulin-glucose-type-2-diabetes
+              - generic [ref=e244]:
+                - img "Fig 1. Pancreatic insulin secretion and cellular GLUT4 glucose gate activation." [ref=e245]
+                - generic [ref=e246]: Interactive Pins
+              - generic [ref=e247]:
+                - generic [ref=e248]:
+                  - generic [ref=e249]: Type 2 Diabetes
+                  - 'heading "How Insulin Unlocks Cells: Understanding Blood Sugar and Type 2 Diabetes" [level=3] [ref=e250]'
+                - generic [ref=e251]:
+                  - generic [ref=e252]: Reviewed by Dr. Kenji Tanaka
+                  - generic [ref=e253]: "376"
+            - 'link "Anatomical diagram of the outer, middle, and inner ear with eustachian tube Interactive Pins Ear Infections Why Kids Get Ear Infections: Middle Ear Drainage and Gentle Relief Reviewed by Dr. Marcus Okafor 312" [ref=e257] [cursor=pointer]':
+              - /url: /article/childhood-ear-infection-anatomy
+              - generic [ref=e258]:
+                - img "Anatomical diagram of the outer, middle, and inner ear with eustachian tube" [ref=e260]
+                - generic [ref=e273]: Interactive Pins
+              - generic [ref=e274]:
+                - generic [ref=e275]:
+                  - generic [ref=e276]: Ear Infections
+                  - 'heading "Why Kids Get Ear Infections: Middle Ear Drainage and Gentle Relief" [level=3] [ref=e277]'
+                - generic [ref=e278]:
+                  - generic [ref=e279]: Reviewed by Dr. Marcus Okafor
+                  - generic [ref=e280]: "312"
+            - 'link "Anatomical diagram of cortical visual aura wave and trigeminal nerve branches Interactive Pins Migraine & Headaches Migraine Pathways Explained: Aura Waves, Triggers, and Early Relief Reviewed by Dr. Samir Haddad 264" [ref=e284] [cursor=pointer]':
+              - /url: /article/migraine-aura-brain-pathways
+              - generic [ref=e285]:
+                - img "Anatomical diagram of cortical visual aura wave and trigeminal nerve branches" [ref=e287]
+                - generic [ref=e297]: Interactive Pins
+              - generic [ref=e298]:
+                - generic [ref=e299]:
+                  - generic [ref=e300]: Migraine & Headaches
+                  - 'heading "Migraine Pathways Explained: Aura Waves, Triggers, and Early Relief" [level=3] [ref=e301]'
+                - generic [ref=e302]:
+                  - generic [ref=e303]: Reviewed by Dr. Samir Haddad
+                  - generic [ref=e304]: "264"
+    - contentinfo [ref=e308]:
+      - generic [ref=e309]:
+        - generic [ref=e310]:
+          - link "Kumars MED" [ref=e311] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e325]: Plain-language medical guides paired with interactive anatomical diagrams, written with health educators and reviewed by licensed physicians.
+          - button "Add to Home Screen" [ref=e327]
+        - generic [ref=e332]:
+          - heading "Quick Links" [level=3] [ref=e333]
+          - list [ref=e334]:
+            - listitem [ref=e335]:
+              - link "Topics Directory" [ref=e336] [cursor=pointer]:
+                - /url: /topics
+            - listitem [ref=e337]:
+              - link "Explore Articles" [ref=e338] [cursor=pointer]:
+                - /url: /explore
+            - listitem [ref=e339]:
+              - link "About Kumars MED" [ref=e340] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e341]:
+              - link "Saved Reading List" [ref=e342] [cursor=pointer]:
+                - /url: /profile
+            - listitem [ref=e343]:
+              - link "Visual Tutorial" [ref=e344] [cursor=pointer]:
+                - /url: /tutorial
+            - listitem [ref=e345]:
+              - link "Author & Reviewer Studio" [ref=e346] [cursor=pointer]:
+                - /url: /studio
+        - generic [ref=e347]:
+          - heading "Medical Trust" [level=3] [ref=e348]
+          - list [ref=e349]:
+            - listitem [ref=e350]:
+              - link "Medical Disclaimer" [ref=e351] [cursor=pointer]:
+                - /url: /disclaimer
+            - listitem [ref=e352]:
+              - link "Editorial Policy" [ref=e353] [cursor=pointer]:
+                - /url: /about#editorial-policy
+            - listitem [ref=e354]:
+              - link "Privacy Policy" [ref=e355] [cursor=pointer]:
+                - /url: /disclaimer#privacy
+      - generic [ref=e357]:
+        - generic [ref=e358]: © 2026 Kumars MED Public Health Library
+        - generic [ref=e359]: Educational information only · Not a substitute for personal medical advice
+  - dialog "Loading Kumars MED" [ref=e360]:
+    - generic [ref=e376]: Kumars MED
+    - paragraph [ref=e380]: Loading medical guides...
